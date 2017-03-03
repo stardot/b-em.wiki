@@ -22,7 +22,7 @@ cleanbem.bat
 makebem.bat
 copy src\b-em.exe \MinGW\b-em-runtime
 ```
-Note: ignore any errors from the cleanbem/bat script
+Note: ignore any errors from the cleanbem.bat script
 
 In Windows Explorer. navigate to \MinGW\b-em-runtime and click on b-em.exe
 
