@@ -10,7 +10,7 @@ Note: If you put it anywhere else, you will have to change some paths in cleanbe
 Install the Windows git client from here:
 https://git-scm.com/download/win
 
-Open a GIT Bash shell and clone the project:
+Open a GIT Bash shell and clone the project (or use a git frontend of your choice to clone the project):
 ```
 cd <some directory>
 git clone https://github.com/stardot/b-em.git
