@@ -17,12 +17,12 @@ git clone https://github.com/stardot/b-em.git
 ```
 Open a Windows Command shell and
 ```
-cd <some directory>/b-em
-cleanbem.bat
+cd <the b-em directory created above>
+cleanem.bat
 makebem.bat
 copy src\b-em.exe \MinGW\b-em-runtime
 ```
-Note: ignore any errors from the cleanbem.bat script
+Note: ignore any errors from the cleanem.bat script
 
 In Windows Explorer. navigate to \MinGW\b-em-runtime and click on b-em.exe
 
