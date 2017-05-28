@@ -2,6 +2,8 @@
 ## Scope
 These instructions are for Raspbian, which is a variant of Debian for the Raspberry Pi. Debian should be identical. Ubuntu is also very similar so it is likely that the same instructions will work for Ubuntu and it's variants. For other versions of Linux it will be necessary to install the compiler (gcc) together with automake 1.11 and the libraries - refer to the documentation for that distribution for instructions on how to do this. Package names may be slightly different, but should still be recognisable.
 
+Please also note that the main readme has notes on compiling, and is likely to be more up to date than this page. Make sure you check it as well.
+
 ## The How To
 First set up the network, either plug in a network cable or configure the wifi.
 
@@ -29,8 +31,9 @@ If you want the development version from this repository, use:
     wget https://github.com/stardot/b-em/archive/master.zip
     unzip master.zip
     cd b-em-master
+    ./autogen.sh
 
-If you want another version, it is pretty easy to tailor the above commands, just download it however you like, unzip it, and change to the directory with the files including _configure_ in.
+If you want another version, it is pretty easy to tailor the above commands, just download it however you like, unzip it, and change to the directory with the files including _configure_ or _autogen.sh_ in. If the configure command doesn't exist, then run autogen.sh as above to create it.
 
     ./configure
     make
