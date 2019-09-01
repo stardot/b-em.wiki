@@ -2,6 +2,7 @@
 
 Once b-em has been installed and loaded, it isn't obvious how to use it, particularly for those new to the BBC micro, or who have forgotten the commands required to make it work. Even for those who remember how to use it b-em emulates quite a lot of rare hardware, which requires a little effort to set up and get working. This guide is intended to walk the user through some of the features of the program using some demonstration media included with the program.
 
+
 ## BBC Model B
 
 The BBC Micro computer originally came in two versions, Model B and a cut down version which is the Model A. It is significantly easier to use a Model B with a disc drive. Acorn provided a disc controller based on the 8271 controller, and so this has become the standard method of loading programs in emulators. It is the default configuration in b-em and the majority of disc and tape images will work in this configuration. From the `Model` menu, ensure that the `BBC B w8271 FDC` is selected.
@@ -13,6 +14,7 @@ The computer came with a disc containing programs which demonstrated the capabil
 Note, b-em is configured so that the keys are in the same location as on the BBC micro - press `@` to get a `*` on a UK keyboard, or `"` on a US keyboard.
 
 However, to run the programs, all you need to do is press SHIFT-Break. Break is the F12 key on the PC keyboard. This will run the configured programs which guide the user through the demonstration programs.
+
 
 ## Cassette tape
 
@@ -43,6 +45,7 @@ Cassette tape images of the Welcome programs are also supplied.
 * `Welcome-BBCMaster-Side1_BM.uef` contains the utilities.
 
 When asked if you have motor control, reply `Y`. The programs still work if you type `N`, but they will ask you to stop and start the tape recorder, which is done automatically by the emulator.
+
 
 ## Music 500/5000
 
