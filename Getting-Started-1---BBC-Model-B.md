@@ -8,7 +8,7 @@ The BBC Micro computer originally came in two versions, Model B and a cut down v
 
 The computer came with a disc containing programs which demonstrated the capabilities of the machine. This is included in the archive. To open it, use Disc->Load Disc :0/2... from the menu. Navigate to the path containing the b-em program. Change to the discs directory and select Welcome.ssd. This in effect inserts the disc into the drive. Its directory can be viewed using the command
 
-*.
+`*.`
 
 Note, b-em is configured so that the keys are in the same location as on the BBC micro - press @ to get a *.
 
