@@ -49,7 +49,7 @@ When asked if you have motor control, reply `Y`. The programs still work if you 
 
 ## Music 500/5000
 
-This is an electronic synthesizer which can be controlled by the BBC computer by plugging it into the 1MHz bus and connecting up an amplifier. To enable it in the emulator, make sure `Music 5000` is enabled in the `Sound...` menu under `Settings`. Load the disc image `Music500.ssd` and boot it with SHIFT-Break. Ample is started. To get started, type:
+The Music 500 and later the Music 5000 are electronic synthesizers which can be controlled by the BBC computer by plugging it into the 1MHz bus and connecting up an amplifier. These systems only differ in the software, the 5000 being an updated version. To enable it in the emulator, make sure `Music 5000` is enabled in the `Sound...` menu under `Settings`. Load the disc image `Music500.ssd` and boot it with SHIFT-Break. Ample is started. To get started, type:
 ```
 "INDEX" LOADRUN
 ```
