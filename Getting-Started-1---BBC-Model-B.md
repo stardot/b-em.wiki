@@ -10,7 +10,7 @@ The computer came with a disc containing programs which demonstrated the capabil
 
 `*.`
 
-Note, b-em is configured so that the keys are in the same location as on the BBC micro - press @ to get a *.
+Note, b-em is configured so that the keys are in the same location as on the BBC micro - press `@` to get a `*` on a UK keyboard, or `"` on a US keyboard.
 
 However, to run the programs, all you need to do is press SHIFT-Break. Break is the F12 key on the PC keyboard. This will run the configured programs which guide the user through the demonstration programs.
 
