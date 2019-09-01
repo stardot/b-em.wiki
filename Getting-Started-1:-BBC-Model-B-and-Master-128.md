@@ -47,10 +47,23 @@ Cassette tape images of the Welcome programs are also supplied.
 When asked if you have motor control, reply `Y`. The programs still work if you type `N`, but they will ask you to stop and start the tape recorder, which is done automatically by the emulator.
 
 
-## Music 500/5000
+## Music 500/5000 and 3000
 
 The Music 500 and later the Music 5000 are electronic synthesizers which can be controlled by the BBC computer by plugging it into the 1MHz bus and connecting up an amplifier. These systems only differ in the software, the 5000 being an updated version. To enable it in the emulator, make sure `Music 5000` is enabled in the `Sound...` menu under `Settings`. Load the disc image `Music500.ssd` and boot it with SHIFT-Break. Ample is started. To get started, type:
 ```
 "INDEX" LOADRUN
 ```
 This will load and run the index which gives instructions on the demos that are included with the disc.
+
+The Music 3000 is an add on for the Music 5000 which gives extra voices, and is included with the Music 5000 option in  b-em. To demonstrate this working, switch to model `BBC Master 128` and load `Music5plus3000.ssd`. Boot it using SHIFT-Break. This will load some ROM images into sideways RAM. Boot the disc again using SHIFT-Break, and the Studio 5000 menu will appear. Press `TAB` to get to the command line, then type:
+```
+"jukebox"LOADRUN
+```
+This will load the menu. Many discs for the Music 5000 use the jukebox file as a menu. The music files are at the bottom of the menu under selections from AMPLE Albums.
+
+* from COSMIX - In Concert - Pilgrim Beart
+* from AMPLE Bytes back - Pavane - Gabriel Faure
+* from Notes - A Pilgrim - Pachabel
+* from Music City - This file seems to be missing.
+
+Studio 5000 is a very complex and capable program which can be used to compose and mix music. B-em has capability to connect it with a modern MIDI keyboard. This is all beyond the scope of this guide.
