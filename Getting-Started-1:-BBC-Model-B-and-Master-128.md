@@ -23,7 +23,23 @@ Most users started without a disc drive, so had to use a cassette tape to store 
 CH.""
 ```
 
-CH. is short for CHAIN, which loads the program into memory and runs it. The empty filename given tells the computer to load the first file on the cassette, which in this case is INTRO. The tape loads slowly, just as fast as it would on the original computer. It can be sped up by selecting fast from the `Tape`->`Tape Speed` menu. 
+CH. is short for CHAIN, which loads the program into memory and runs it. The empty filename given tells the computer to load the first file on the cassette, which in this case is INTRO. The tape loads slowly, just as fast as it would on the original computer. It can be sped up by selecting fast from the `Tape`->`Tape Speed` menu. There is no need to stop the tape when the program asks - the emulator does this automatically.
+
+
 ## BBC Master 128
 
-The BBC Master 128 was a major upgrade to the BBC Micro. 
+The BBC Master 128 was a major upgrade to the BBC Micro. It is largely compatible with the model B, but hardware changes mean some programs written for the Model B won't work on this version. Any programs written to take advantage of the new hardware won't work on the Model B, but there are surprisingly few of these.
+
+It also came with a welcome disc which can be loaded as above. Load `MasterWelcome.adl`. This is an ADFS disc. Select the ADFS file system and then load the disc by typing:
+```
+*FADFS
+CH."Welcome80"
+```
+This loads some programs which educate the user about the features of the computer in a similar manner to the BBC B welcome disc. There are also some utilities on the disc, the menu can be accessed using SHIFT-Break (i.e. SHIFT-F12).
+
+Cassette tape images of the Welcome programs are also supplied. 
+ 
+* `Welcome-BBCMaster-Side1_BM.uef` contains the demonstration programs.
+* `Welcome-BBCMaster-Side1_BM.uef` contains the utilities.
+
+When asked if you have motor control, reply `Y`. The programs still work if you type `N`, but they will ask you to stop and start the tape recorder, which is done automatically by the emulator.
