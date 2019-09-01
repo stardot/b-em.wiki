@@ -18,8 +18,10 @@ However, to run the programs, all you need to do is press SHIFT-Break. Break is 
 
 Most users started without a disc drive, so had to use a cassette tape to store programs. This was typically a cassette player used for recording or playing music. This has been emulated in b-em. To load a tape, use the `Tape`->`Load tape...` from the menu. As above, navigate to the b-em directory and go to the `tapes` subdirectory. Select `Welcome_B.uef` to load the tape version of the welcome disc. The computer needs to be put into tape mode, before loading the programs using:
 
-`*TAPE`
-`CH.""`
+`
+*TAPE
+CH.""
+`
 
 CH. is short for CHAIN, which loads the program into memory and runs it. The empty filename given tells the computer to load the first file on the cassette, which in this case is INTRO. The tape loads slowly, just as fast as it would on the original computer. It can be sped up by selecting fast from the `Tape`->`Tape Speed` menu. 
 ## BBC Master 128
