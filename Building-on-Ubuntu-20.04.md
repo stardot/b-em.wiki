@@ -8,8 +8,8 @@ Switch to the project directory:<br>
 ```cd b-em```<br>
 Build the executable:<br>
 ```./autogen.sh && ./configure && make```<br>
-If you have a multi-core processor you can cut the build time by using -j, for example:
-```make -j4```
+If you have a multi-core processor you can cut the build time by using -j, for example:<br>
+```make -j4```<br>
 as the final part of the above.  Hopefully, time to run it:<br>
 ```./b-em```
 
