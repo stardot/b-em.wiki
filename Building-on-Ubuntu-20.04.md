@@ -1,7 +1,7 @@
 From your home directory:
 
 Let get some packages:<br>
-```sudo apt-get install build-essentials git liballegro5-dev```<br>
+```sudo apt-get install build-essential git liballegro5-dev```<br>
 Now let's get the code:<br>
 ```git clone https://github.com/stardot/b-em.git```<br>
 Switch to the project directory:<br>
