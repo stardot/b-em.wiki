@@ -1,5 +1,5 @@
-From your home directory:
-
+It is best to make sure your  system is up to date first then open a terminal.<br>
+from your home directory.<br>
 Let get some packages:<br>
 ```sudo apt-get install build-essential git liballegro5-dev```<br>
 Now let's get the code:<br>
