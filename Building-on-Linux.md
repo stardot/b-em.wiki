@@ -18,7 +18,7 @@ To download, build and install the current development version from this reposit
 
     git clone https://github.com/stardot/b-em.git
     cd b-em/
-    ./autogen.sh && ./configure && make
+    autoupdate && ./autogen.sh && ./configure && make
     sudo make install
 
 While it's compiling, go and make a cup of tea. It takes a while on a Raspberry Pi - quicker on bigger computers. Don't worry about the warnings which are typically caused by the compiler getting more picky since the code was written, it still works OK. When the prompt comes back after `sudo make install`, try it out:
